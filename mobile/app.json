@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Site Progress",
+    "slug": "site-progress",
+    "version": "1.0.0",
+    "android": {
+      "package": "vn.nhatanh.siteprogress"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Cho phép chụp ảnh hiện trường",
+          "photosPermission": "Cho phép chọn ảnh hiện trường",
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}

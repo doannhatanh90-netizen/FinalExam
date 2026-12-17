@@ -1,0 +1,22 @@
+{
+  "name": "site-progress-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "chart.js": "^4.6.3",
+    "dotenv": "^16.4.7",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "html5-qrcode": "^2.3.9",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.5",
+    "multer": "^2.5.0",
+    "qrcode": "^1.5.4"
+  }
+}

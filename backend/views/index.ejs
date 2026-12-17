@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101f32">
+  <title>SiteProgress | Đoàn Mai Nhật Anh</title>
+  <link rel="stylesheet" href="/style.css?v=3">
+</head>
+<body data-page="<%= page %>">
+  <% if (page !== 'login') { %>
+    <aside class="sidebar">
+      <a class="brand" href="/dashboard"><span class="brand-mark">SP</span><span>SITE<span class="accent">PROGRESS</span><small>Quản lý công trình</small></span></a>
+      <nav id="nav" aria-label="Điều hướng"></nav>
+      <div class="sidebar-bottom">
+        <div class="profile"><span class="avatar" id="avatar">NA</span><div><strong id="profile-name">Đoàn Mai Nhật Anh</strong><small id="profile-role">Hệ thống quản lý</small></div></div>
+        <small>Đồ án cuối môn · Đoàn Mai Nhật Anh</small>
+      </div>
+    </aside>
+  <% } %>
+  <main>
+    <% if (page !== 'login') { %>
+      <header class="topbar">
+        <div><small class="subtitle">SITEPROGRESS / QUẢN LÝ</small><h1 id="title"></h1></div>
+        <div class="header-actions"><button id="theme" class="secondary" type="button">🌙 Giao diện tối</button><button id="logout" class="secondary" type="button">Đăng xuất</button></div>
+      </header>
+    <% } %>
+    <div id="message" role="status" aria-live="polite" hidden></div>
+    <section id="content"></section>
+    <footer class="main-footer">© 2026 SiteProgress · Đoàn Mai Nhật Anh</footer>
+  </main>
+  <dialog id="detail-dialog"><div class="dialog-content" id="dialog-body"></div><button type="button" id="close-dialog" class="secondary">Đóng</button></dialog>
+  <% if (page === 'dashboard') { %><script src="/vendor/chart.js" defer></script><% } %>
+  <% if (page === 'scan') { %><script src="/vendor/html5-qrcode.js" defer></script><% } %>
+  <script src="/app.js?v=3" defer></script>
+</body>
+</html>
