@@ -4,7 +4,13 @@
     "slug": "site-progress",
     "version": "1.0.0",
     "android": {
-      "package": "vn.nhatanh.siteprogress"
+      "package": "vn.nhatanh.siteprogress",
+      "icon": "./assets/siteprogress-icon/icon.png",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/siteprogress-icon/foreground.png",
+        "backgroundColor": "#10283F",
+        "monochromeImage": "./assets/siteprogress-icon/mono.png"
+      }
     },
     "plugins": [
       "expo-secure-store",
@@ -16,6 +22,12 @@
           "microphonePermission": false
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ad3f4438-be85-4052-a732-e9fe17bb9a65"
+      }
+    },
+    "icon": "./assets/siteprogress-icon/icon.png"
   }
 }
